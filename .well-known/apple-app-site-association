@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["B8ANYGLUWU.dev.sangku.recipelab"],
+        "components": [
+          {
+            "/": "/r/*",
+            "comment": "Recipe bytes stay in the URL fragment and are not stored here."
+          }
+        ]
+      }
+    ]
+  }
+}
